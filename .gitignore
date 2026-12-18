@@ -16,6 +16,10 @@ output/final-report/stage2/
 .DS_Store
 Thumbs.db
 
+# 文档备份与 Word 临时锁文件
+*.bak
+~$*
+
 # IDE
 .idea/
 .vscode/
